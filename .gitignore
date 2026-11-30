@@ -1,0 +1,5 @@
+*.log
+*.tmp
+*.bak
+temp_cotizaciones/
+.DS_Store
